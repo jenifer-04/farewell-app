@@ -1,0 +1,58 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff3e6; /* mild orange background */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 420px;
+    margin: auto;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* 🔥 Bigger image */
+img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;   /* 🔥 shows full image */
+    background: #fff;      /* optional: adds clean background */
+    border-radius: 15px;
+}
+/* Title */
+h2 {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+/* Text */
+p {
+    font-size: 16px;
+    color: #444;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #ff944d; /* mild orange button */
+    color: white;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: #ff7a1a;
+}
